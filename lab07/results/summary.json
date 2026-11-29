@@ -1,0 +1,10 @@
+{
+  "products": 266,
+  "vocabulary_size": 3730,
+  "matrix_shape": [
+    266,
+    266
+  ],
+  "unique_pairs": 35245,
+  "zero_vectors": 0
+}

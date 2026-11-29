@@ -1,0 +1,177 @@
+[
+  {
+    "index_a": 24,
+    "index_b": 35,
+    "name_a": "Henri Wintermans Corona Sumatra Single",
+    "name_b": "Leobancroft Kids 24 Pack Mini Band Pastel",
+    "similarity": 1.0,
+    "shared_terms": [
+      "information"
+    ]
+  },
+  {
+    "index_a": 66,
+    "index_b": 67,
+    "name_a": "Tesco Numerical Candle 1",
+    "name_b": "Tesco Numerical Candle 3",
+    "similarity": 1.0,
+    "shared_terms": [
+      "garden",
+      "welwyn",
+      "city",
+      "tesco",
+      "stores",
+      "ltd",
+      "return",
+      "information"
+    ]
+  },
+  {
+    "index_a": 66,
+    "index_b": 68,
+    "name_a": "Tesco Numerical Candle 1",
+    "name_b": "Tesco Numerical Candle 5",
+    "similarity": 1.0,
+    "shared_terms": [
+      "garden",
+      "welwyn",
+      "city",
+      "tesco",
+      "stores",
+      "ltd",
+      "return",
+      "information"
+    ]
+  },
+  {
+    "index_a": 66,
+    "index_b": 72,
+    "name_a": "Tesco Numerical Candle 1",
+    "name_b": "Tesco Numerical Candle 6",
+    "similarity": 1.0,
+    "shared_terms": [
+      "garden",
+      "welwyn",
+      "city",
+      "tesco",
+      "stores",
+      "ltd",
+      "return",
+      "information"
+    ]
+  },
+  {
+    "index_a": 67,
+    "index_b": 68,
+    "name_a": "Tesco Numerical Candle 3",
+    "name_b": "Tesco Numerical Candle 5",
+    "similarity": 1.0,
+    "shared_terms": [
+      "garden",
+      "welwyn",
+      "city",
+      "tesco",
+      "stores",
+      "ltd",
+      "return",
+      "information"
+    ]
+  },
+  {
+    "index_a": 67,
+    "index_b": 72,
+    "name_a": "Tesco Numerical Candle 3",
+    "name_b": "Tesco Numerical Candle 6",
+    "similarity": 1.0,
+    "shared_terms": [
+      "garden",
+      "welwyn",
+      "city",
+      "tesco",
+      "stores",
+      "ltd",
+      "return",
+      "information"
+    ]
+  },
+  {
+    "index_a": 68,
+    "index_b": 72,
+    "name_a": "Tesco Numerical Candle 5",
+    "name_b": "Tesco Numerical Candle 6",
+    "similarity": 1.0,
+    "shared_terms": [
+      "garden",
+      "welwyn",
+      "city",
+      "tesco",
+      "stores",
+      "ltd",
+      "return",
+      "information"
+    ]
+  },
+  {
+    "index_a": 75,
+    "index_b": 76,
+    "name_a": "Tesco Age 18 Balloons 6 Pack",
+    "name_b": "Tesco Age 21 Balloons 6 Pack",
+    "similarity": 1.0,
+    "shared_terms": [
+      "balloons",
+      "uninflated",
+      "broken",
+      "age",
+      "years",
+      "discard",
+      "choke",
+      "suffocate",
+      "children",
+      "latex",
+      "rubber",
+      "adult"
+    ]
+  },
+  {
+    "index_a": 75,
+    "index_b": 77,
+    "name_a": "Tesco Age 18 Balloons 6 Pack",
+    "name_b": "Tesco Age 40 Balloons 6 Pack",
+    "similarity": 1.0,
+    "shared_terms": [
+      "balloons",
+      "uninflated",
+      "broken",
+      "age",
+      "years",
+      "discard",
+      "choke",
+      "suffocate",
+      "children",
+      "latex",
+      "rubber",
+      "adult"
+    ]
+  },
+  {
+    "index_a": 75,
+    "index_b": 79,
+    "name_a": "Tesco Age 18 Balloons 6 Pack",
+    "name_b": "Tesco Age 30 Balloons 6 Pack",
+    "similarity": 1.0,
+    "shared_terms": [
+      "balloons",
+      "uninflated",
+      "broken",
+      "age",
+      "years",
+      "discard",
+      "choke",
+      "suffocate",
+      "children",
+      "latex",
+      "rubber",
+      "adult"
+    ]
+  }
+]
